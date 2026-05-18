@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bounce Animation (Responsive)</title>
+    <style>
+        body{
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            display: flex;
+            flex-direction: column;
+
+        }
+
+        h1{
+            display: flex;
+            text-align: center;
+
+
+        }
+        .container{
+            background-color: rgb(21, 164, 225);
+            height: 70vh;
+            width: 70vw;
+            position: relative;
+            border: 1px solid black;
+        }
+
+        .ball{
+            background-color: red;
+            height: 70px;
+            width: 70px;
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            border: 1px solid black;
+            border-radius: 70px;
+      
+
+            animation: MotionX 3s linear 1s infinite alternate, MotionY 1s ease-out 1s infinite alternate;
+
+        }
+
+
+         @keyframes MotionX {
+            from{
+                left: 0;
+            }
+            to{
+                left: calc(100% - 70px);
+            }
+         }
+
+         @keyframes MotionY {
+            to{
+                transform: translateY(-40vh);
+            }
+
+         }
+
+        
+
+    </style>
+</head>
+<body>
+    <h1>Created By Vaibhav Mishra</h1>
+    <div class="container">
+        <div class="ball">
+        </div>
+    </div>
+</body>
+</html>
